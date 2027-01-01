@@ -84,7 +84,7 @@
     "react": "19.3.1",
     "react-datepicker": "^8.10.0",
     "react-dom": "19.3.1",
-    "tailwind-merge": "^3.7.0",
+    "tailwind-merge": "^3.7.3",
     "tailwindcss-animate": "^1.0.7"
   },
   "devDependencies": {
