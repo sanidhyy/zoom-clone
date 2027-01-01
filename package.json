@@ -93,7 +93,7 @@
     "@types/react-datepicker": "^7.0.0",
     "@types/react-dom": "^19",
     "@tailwindcss/postcss": "^4.3.3",
-    "eslint": "^10.9.1",
+    "eslint": "^10.17.0",
     "eslint-config-next": "16.4.6",
     "eslint-plugin-unused-imports": "^4.4.1",
     "postcss": "^8.5.32",
